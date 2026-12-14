@@ -1,0 +1,16 @@
+{
+  "name": "claudiohx",
+  "version": "1.0.0",
+  "description": "ClaudioHX, bot de Discord del servidor de Hitox",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "discord.js": "^14.25.0",
+    "dotenv": "^17.0.0"
+  }
+}
